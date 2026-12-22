@@ -1,0 +1,7 @@
+pandas
+numpy
+pyarrow
+tabulate
+# 예측을 다시 할 때만(GPU 권장)
+# chronos-forecasting==2.3.2
+# torch
